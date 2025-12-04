@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doughlicious 2025 Strategic Planning</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #1a1a1a;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #0088cc 0%, #005580 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            margin-top: 5px;
+            font-size: 0.9rem;
+        }
+        
+        .nav-controls {
+            background: #222;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 80px;
+            z-index: 99;
+            border-bottom: 1px solid #333;
+        }
+        
+        .nav-controls button {
+            background: #0088cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+        
+        .nav-controls button:hover {
+            background: #00aaff;
+            transform: translateY(-1px);
+        }
+        
+        .nav-controls select {
+            padding: 10px 15px;
+            border-radius: 5px;
+            border: 1px solid #444;
+            background: #333;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        
+        .page-info {
+            color: #aaa;
+            font-size: 14px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        
+        .slide {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+            scroll-margin-top: 160px;
+        }
+        
+        .slide-header {
+            background: #333;
+            color: #888;
+            padding: 10px 20px;
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .slide-number {
+            background: #0088cc;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-weight: bold;
+        }
+        
+        .slide img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .toc {
+            background: #222;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .toc h2 {
+            color: #0088cc;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+        }
+        
+        .toc-item {
+            background: #333;
+            padding: 15px;
+            border-radius: 5px;
+            color: #ccc;
+            text-decoration: none;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .toc-item:hover {
+            background: #0088cc;
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        .toc-item .page-num {
+            background: #0088cc;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            min-width: 35px;
+            text-align: center;
+        }
+        
+        .toc-item:hover .page-num {
+            background: white;
+            color: #0088cc;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #0088cc;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 20px;
+            box-shadow: 0 4px 15px rgba(0,136,204,0.4);
+            transition: all 0.2s;
+            z-index: 100;
+        }
+        
+        .back-to-top:hover {
+            background: #00aaff;
+            transform: translateY(-3px);
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            
+            .nav-controls {
+                top: 60px;
+                padding: 10px;
+                gap: 10px;
+            }
+            
+            .container {
+                padding: 15px 10px;
+            }
+            
+            .slide {
+                margin-bottom: 25px;
+            }
+        }
+        
+        @media print {
+            .header, .nav-controls, .toc, .back-to-top {
+                display: none;
+            }
+            
+            .slide {
+                page-break-after: always;
+                box-shadow: none;
+                margin: 0;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>HIYA! 2025 Strategic Planning</h1>
+        <p>Doughlicious Strategic Planning Document</p>
+    </div>
+    
+    <div class="nav-controls">
+        <button onclick="scrollToSlide(1)">⏮ First</button>
+        <button onclick="prevSlide()">◀ Previous</button>
+        <select id="slideSelect" onchange="scrollToSlide(this.value)">
+            <option value="1">Page 1 - Cover</option>
+            <option value="2">Page 2 - Agenda</option>
+            <option value="3">Page 3 - Intros and Organisation</option>
+            <option value="4">Page 4 - Doughlicious Team</option>
+            <option value="5">Page 5 - FY24 Year in Review</option>
+            <option value="6">Page 6 - FY24 Scorecard</option>
+            <option value="7">Page 7 - Finance and Operations</option>
+            <option value="8">Page 8 - Weekly Sales Report</option>
+            <option value="9">Page 9 - Trade Spend Tracker</option>
+            <option value="10">Page 10 - Marketing Spend Tracker</option>
+            <option value="11">Page 11 - Retailer Sales Report 1</option>
+            <option value="12">Page 12 - Retailer Sales Report 2</option>
+            <option value="13">Page 13 - Distribution Gap Report</option>
+            <option value="14">Page 14 - Logistic KPI Report</option>
+            <option value="15">Page 15 - OTIF Report</option>
+            <option value="16">Page 16 - Days to Sell</option>
+            <option value="17">Page 17 - FY25 Strategic Priorities</option>
+            <option value="18">Page 18 - Overview</option>
+            <option value="19">Page 19 - Forecasting Considerations</option>
+            <option value="20">Page 20 - FY25 Forecast</option>
+            <option value="21">Page 21 - FY25 Revenue Breakdown</option>
+            <option value="22">Page 22 - Revenue Chart</option>
+            <option value="23">Page 23 - UK/Export Commercial</option>
+            <option value="24">Page 24 - £18.6 Million</option>
+            <option value="25">Page 25 - £9.62m Breakdown</option>
+            <option value="26">Page 26 - UK AU Export PL Strategy</option>
+            <option value="27">Page 27 - Structure</option>
+            <option value="28">Page 28 - 2025 Sales Targets</option>
+            <option value="29">Page 29 - Priority Accounts UK/AU</option>
+            <option value="30">Page 30 - Priority Accounts Export/Club/PL</option>
+            <option value="31">Page 31 - Focus Focus Focus</option>
+            <option value="32">Page 32 - Tesco</option>
+            <option value="33">Page 33 - Morrisons</option>
+            <option value="34">Page 34 - ASDA</option>
+            <option value="35">Page 35 - Sainsbury's</option>
+            <option value="36">Page 36 - Waitrose</option>
+            <option value="37">Page 37 - Delivery</option>
+            <option value="38">Page 38 - Distributors</option>
+            <option value="39">Page 39 - Australia</option>
+            <option value="40">Page 40 - Export Grocery</option>
+            <option value="41">Page 41 - Club</option>
+            <option value="42">Page 42 - PL UK & Export</option>
+            <option value="43">Page 43 - UK Summary</option>
+            <option value="44">Page 44 - US Commercial</option>
+            <option value="45">Page 45 - US Breaking Through</option>
+            <option value="46">Page 46 - Category Review</option>
+            <option value="47">Page 47 - Top/Bottom Brands</option>
+            <option value="48">Page 48 - Priority Accounts US</option>
+            <option value="49">Page 49 - Update on Authorizations</option>
+            <option value="50">Page 50 - Submissions Waiting</option>
+            <option value="51">Page 51 - Current Approvals Map</option>
+            <option value="52">Page 52 - Under Review Map</option>
+            <option value="53">Page 53 - US Store Count</option>
+            <option value="54">Page 54 - 2025 USA Forecast</option>
+            <option value="55">Page 55 - US Sales Structure</option>
+            <option value="56">Page 56 - US Summary</option>
+            <option value="57">Page 57 - Marketing Revue</option>
+            <option value="58">Page 58 - From/To</option>
+            <option value="59">Page 59 - Doughlicious Is</option>
+            <option value="60">Page 60 - Snack for the Masses</option>
+            <option value="61">Page 61 - Consumer Target</option>
+            <option value="62">Page 62 - Brand Personality</option>
+            <option value="63">Page 63 - What We Did - 360</option>
+            <option value="64">Page 64 - What We Did - Smashed It</option>
+            <option value="65">Page 65 - Social Media</option>
+            <option value="66">Page 66 - Events</option>
+            <option value="67">Page 67 - Offices & Trade Shows</option>
+            <option value="68">Page 68 - Super Sneaky Shopper</option>
+            <option value="69">Page 69 - Digital Results</option>
+            <option value="70">Page 70 - Instagram Results</option>
+            <option value="71">Page 71 - TikTok Results</option>
+            <option value="72">Page 72 - ROS Uplift</option>
+            <option value="73">Page 73 - IRI Study Results</option>
+            <option value="74">Page 74 - Purchase Intent</option>
+            <option value="75">Page 75 - What We Learned</option>
+            <option value="76">Page 76 - 2025 Brand Strategy</option>
+            <option value="77">Page 77 - Focus on Right Projects</option>
+            <option value="78">Page 78 - Fame - Muscle Memory</option>
+            <option value="79">Page 79 - Summer of Dough 2.0</option>
+            <option value="80">Page 80 - Broaden Coverage</option>
+            <option value="81">Page 81 - Thumb Stopping Social 1</option>
+            <option value="82">Page 82 - Thumb Stopping Social 2</option>
+            <option value="83">Page 83 - Crafty Collabs</option>
+            <option value="84">Page 84 - Trial - Sampling</option>
+            <option value="85">Page 85 - Hit-Squadding</option>
+            <option value="86">Page 86 - Velocity - Fix the Mix</option>
+            <option value="87">Page 87 - Path to Purchase</option>
+            <option value="88">Page 88 - UK 360 Calendar</option>
+            <option value="89">Page 89 - US 360 Calendar</option>
+            <option value="90">Page 90 - NPD</option>
+            <option value="91">Page 91 - Approach to Innovation</option>
+            <option value="92">Page 92 - What Products Need</option>
+            <option value="93">Page 93 - How We Formulate</option>
+            <option value="94">Page 94 - Focus on Projects</option>
+            <option value="95">Page 95 - Stage Gate Process</option>
+            <option value="96">Page 96 - Gate 1</option>
+            <option value="97">Page 97 - 2025 NPD Pipeline</option>
+            <option value="98">Page 98 - 2025 NPD KPIs</option>
+            <option value="99">Page 99 - US Facility Update</option>
+            <option value="100">Page 100 - Co-Manufacturing Timeline</option>
+            <option value="101">Page 101 - Doughlicious Culture</option>
+            <option value="102">Page 102 - Culture Visual</option>
+            <option value="103">Page 103 - Doughlicious Pillars</option>
+            <option value="104">Page 104 - Pillars Detail</option>
+            <option value="105">Page 105 - Culture Image</option>
+            <option value="106">Page 106 - Action Plans</option>
+            <option value="107">Page 107 - Next Steps</option>
+            <option value="108">Page 108 - Closing Remarks</option>
+            <option value="109">Page 109 - End</option>
+        </select>
+        <button onclick="nextSlide()">Next ▶</button>
+        <button onclick="scrollToSlide(109)">Last ⏭</button>
+        <span class="page-info">109 Pages</span>
+    </div>
+    
+    <div class="container">
+        <div class="toc">
+            <h2>📋 Quick Navigation</h2>
+            <div class="toc-grid">
+                <a href="#slide-1" class="toc-item"><span class="page-num">1</span> Cover</a>
+                <a href="#slide-2" class="toc-item"><span class="page-num">2</span> Agenda</a>
+                <a href="#slide-3" class="toc-item"><span class="page-num">3</span> Intros & Organisation</a>
+                <a href="#slide-5" class="toc-item"><span class="page-num">5</span> FY24 Year in Review</a>
+                <a href="#slide-7" class="toc-item"><span class="page-num">7</span> Finance & Operations</a>
+                <a href="#slide-17" class="toc-item"><span class="page-num">17</span> FY25 Strategic Priorities</a>
+                <a href="#slide-23" class="toc-item"><span class="page-num">23</span> UK/Export Commercial</a>
+                <a href="#slide-44" class="toc-item"><span class="page-num">44</span> US Commercial</a>
+                <a href="#slide-57" class="toc-item"><span class="page-num">57</span> Marketing Revue</a>
+                <a href="#slide-90" class="toc-item"><span class="page-num">90</span> New Product Development</a>
+                <a href="#slide-99" class="toc-item"><span class="page-num">99</span> US Facility Update</a>
+                <a href="#slide-101" class="toc-item"><span class="page-num">101</span> Doughlicious Culture</a>
+                <a href="#slide-106" class="toc-item"><span class="page-num">106</span> Action Plans & Next Steps</a>
+            </div>
+        </div>
+        
+        <div class="slide" id="slide-1">
+            <div class="slide-header">
+                <span>Cover</span>
+                <span class="slide-number">1</span>
+            </div>
+            <img src="images/pages-001.png" alt="Page 1 - Cover">
+        </div>
+        
+        <div class="slide" id="slide-2">
+            <div class="slide-header">
+                <span>Agenda for the Day</span>
+                <span class="slide-number">2</span>
+            </div>
+            <img src="images/pages-002.png" alt="Page 2 - Agenda">
+        </div>
+        
+        <div class="slide" id="slide-3">
+            <div class="slide-header">
+                <span>Intros and Organisation</span>
+                <span class="slide-number">3</span>
+            </div>
+            <img src="images/pages-003.png" alt="Page 3 - Intros and Organisation">
+        </div>
+        
+        <div class="slide" id="slide-4">
+            <div class="slide-header">
+                <span>Doughlicious Team</span>
+                <span class="slide-number">4</span>
+            </div>
+            <img src="images/pages-004.png" alt="Page 4 - Doughlicious Team">
+        </div>
+        
+        <div class="slide" id="slide-5">
+            <div class="slide-header">
+                <span>FY24 Year in Review</span>
+                <span class="slide-number">5</span>
+            </div>
+            <img src="images/pages-005.png" alt="Page 5 - FY24 Year in Review">
+        </div>
+        
+        <div class="slide" id="slide-6">
+            <div class="slide-header">
+                <span>FY24 Scorecard</span>
+                <span class="slide-number">6</span>
+            </div>
+            <img src="images/pages-006.png" alt="Page 6 - FY24 Scorecard">
+        </div>
+        
+        <div class="slide" id="slide-7">
+            <div class="slide-header">
+                <span>Finance and Operations Reporting</span>
+                <span class="slide-number">7</span>
+            </div>
+            <img src="images/pages-007.png" alt="Page 7 - Finance and Operations Reporting">
+        </div>
+        
+        <div class="slide" id="slide-8">
+            <div class="slide-header">
+                <span>Weekly Sales Report</span>
+                <span class="slide-number">8</span>
+            </div>
+            <img src="images/pages-008.png" alt="Page 8 - Weekly Sales Report">
+        </div>
+        
+        <div class="slide" id="slide-9">
+            <div class="slide-header">
+                <span>Trade Spend Tracker</span>
+                <span class="slide-number">9</span>
+            </div>
+            <img src="images/pages-009.png" alt="Page 9 - Trade Spend Tracker">
+        </div>
+        
+        <div class="slide" id="slide-10">
+            <div class="slide-header">
+                <span>Marketing Spend Tracker</span>
+                <span class="slide-number">10</span>
+            </div>
+            <img src="images/pages-010.png" alt="Page 10 - Marketing Spend Tracker">
+        </div>
+        
+        <div class="slide" id="slide-11">
+            <div class="slide-header">
+                <span>Retailer Sales Report 1</span>
+                <span class="slide-number">11</span>
+            </div>
+            <img src="images/pages-011.png" alt="Page 11 - Retailer Sales Report 1">
+        </div>
+        
+        <div class="slide" id="slide-12">
+            <div class="slide-header">
+                <span>Retailer Sales Report 2</span>
+                <span class="slide-number">12</span>
+            </div>
+            <img src="images/pages-012.png" alt="Page 12 - Retailer Sales Report 2">
+        </div>
+        
+        <div class="slide" id="slide-13">
+            <div class="slide-header">
+                <span>Distribution Gap Report</span>
+                <span class="slide-number">13</span>
+            </div>
+            <img src="images/pages-013.png" alt="Page 13 - Distribution Gap Report">
+        </div>
+        
+        <div class="slide" id="slide-14">
+            <div class="slide-header">
+                <span>Logistic KPI Report</span>
+                <span class="slide-number">14</span>
+            </div>
+            <img src="images/pages-014.png" alt="Page 14 - Logistic KPI Report">
+        </div>
+        
+        <div class="slide" id="slide-15">
+            <div class="slide-header">
+                <span>OTIF Report</span>
+                <span class="slide-number">15</span>
+            </div>
+            <img src="images/pages-015.png" alt="Page 15 - OTIF Report">
+        </div>
+        
+        <div class="slide" id="slide-16">
+            <div class="slide-header">
+                <span>Days to Sell</span>
+                <span class="slide-number">16</span>
+            </div>
+            <img src="images/pages-016.png" alt="Page 16 - Days to Sell">
+        </div>
+        
+        <div class="slide" id="slide-17">
+            <div class="slide-header">
+                <span>FY25 Strategic Priorities</span>
+                <span class="slide-number">17</span>
+            </div>
+            <img src="images/pages-017.png" alt="Page 17 - FY25 Strategic Priorities">
+        </div>
+        
+        <div class="slide" id="slide-18">
+            <div class="slide-header">
+                <span>Overview</span>
+                <span class="slide-number">18</span>
+            </div>
+            <img src="images/pages-018.png" alt="Page 18 - Overview">
+        </div>
+        
+        <div class="slide" id="slide-19">
+            <div class="slide-header">
+                <span>Forecasting Considerations</span>
+                <span class="slide-number">19</span>
+            </div>
+            <img src="images/pages-019.png" alt="Page 19 - Forecasting Considerations">
+        </div>
+        
+        <div class="slide" id="slide-20">
+            <div class="slide-header">
+                <span>FY25 Forecast</span>
+                <span class="slide-number">20</span>
+            </div>
+            <img src="images/pages-020.png" alt="Page 20 - FY25 Forecast">
+        </div>
+        
+        <div class="slide" id="slide-21">
+            <div class="slide-header">
+                <span>FY25 Revenue by Product Line</span>
+                <span class="slide-number">21</span>
+            </div>
+            <img src="images/pages-021.png" alt="Page 21 - FY25 Revenue Breakdown">
+        </div>
+        
+        <div class="slide" id="slide-22">
+            <div class="slide-header">
+                <span>Revenue Chart</span>
+                <span class="slide-number">22</span>
+            </div>
+            <img src="images/pages-022.png" alt="Page 22 - Revenue Chart">
+        </div>
+        
+        <div class="slide" id="slide-23">
+            <div class="slide-header">
+                <span>UK / Export Commercial Review</span>
+                <span class="slide-number">23</span>
+            </div>
+            <img src="images/pages-023.png" alt="Page 23 - UK/Export Commercial">
+        </div>
+        
+        <div class="slide" id="slide-24">
+            <div class="slide-header">
+                <span>£18.6 Million</span>
+                <span class="slide-number">24</span>
+            </div>
+            <img src="images/pages-024.png" alt="Page 24 - £18.6 Million">
+        </div>
+        
+        <div class="slide" id="slide-25">
+            <div class="slide-header">
+                <span>£9.62m Breakdown</span>
+                <span class="slide-number">25</span>
+            </div>
+            <img src="images/pages-025.png" alt="Page 25 - £9.62m Breakdown">
+        </div>
+        
+        <div class="slide" id="slide-26">
+            <div class="slide-header">
+                <span>UK, AU, Export & PL Commercial Strategy</span>
+                <span class="slide-number">26</span>
+            </div>
+            <img src="images/pages-026.png" alt="Page 26 - UK AU Export PL Strategy">
+        </div>
+        
+        <div class="slide" id="slide-27">
+            <div class="slide-header">
+                <span>UK, AU, Export & PL Structure</span>
+                <span class="slide-number">27</span>
+            </div>
+            <img src="images/pages-027.png" alt="Page 27 - Structure">
+        </div>
+        
+        <div class="slide" id="slide-28">
+            <div class="slide-header">
+                <span>2025 UK, AU, Export & PL Sales Targets</span>
+                <span class="slide-number">28</span>
+            </div>
+            <img src="images/pages-028.png" alt="Page 28 - 2025 Sales Targets">
+        </div>
+        
+        <div class="slide" id="slide-29">
+            <div class="slide-header">
+                <span>2025 Priority Accounts - UK & AU Grocery</span>
+                <span class="slide-number">29</span>
+            </div>
+            <img src="images/pages-029.png" alt="Page 29 - Priority Accounts UK/AU">
+        </div>
+        
+        <div class="slide" id="slide-30">
+            <div class="slide-header">
+                <span>2025 Priority Accounts - Export, Club, PL</span>
+                <span class="slide-number">30</span>
+            </div>
+            <img src="images/pages-030.png" alt="Page 30 - Priority Accounts Export/Club/PL">
+        </div>
+        
+        <div class="slide" id="slide-31">
+            <div class="slide-header">
+                <span>Focus Focus Focus</span>
+                <span class="slide-number">31</span>
+            </div>
+            <img src="images/pages-031.png" alt="Page 31 - Focus Focus Focus">
+        </div>
+        
+        <div class="slide" id="slide-32">
+            <div class="slide-header">
+                <span>Tesco</span>
+                <span class="slide-number">32</span>
+            </div>
+            <img src="images/pages-032.png" alt="Page 32 - Tesco">
+        </div>
+        
+        <div class="slide" id="slide-33">
+            <div class="slide-header">
+                <span>Morrisons</span>
+                <span class="slide-number">33</span>
+            </div>
+            <img src="images/pages-033.png" alt="Page 33 - Morrisons">
+        </div>
+        
+        <div class="slide" id="slide-34">
+            <div class="slide-header">
+                <span>ASDA</span>
+                <span class="slide-number">34</span>
+            </div>
+            <img src="images/pages-034.png" alt="Page 34 - ASDA">
+        </div>
+        
+        <div class="slide" id="slide-35">
+            <div class="slide-header">
+                <span>Sainsbury's</span>
+                <span class="slide-number">35</span>
+            </div>
+            <img src="images/pages-035.png" alt="Page 35 - Sainsbury's">
+        </div>
+        
+        <div class="slide" id="slide-36">
+            <div class="slide-header">
+                <span>Waitrose</span>
+                <span class="slide-number">36</span>
+            </div>
+            <img src="images/pages-036.png" alt="Page 36 - Waitrose">
+        </div>
+        
+        <div class="slide" id="slide-37">
+            <div class="slide-header">
+                <span>Delivery</span>
+                <span class="slide-number">37</span>
+            </div>
+            <img src="images/pages-037.png" alt="Page 37 - Delivery">
+        </div>
+        
+        <div class="slide" id="slide-38">
+            <div class="slide-header">
+                <span>Distributors</span>
+                <span class="slide-number">38</span>
+            </div>
+            <img src="images/pages-038.png" alt="Page 38 - Distributors">
+        </div>
+        
+        <div class="slide" id="slide-39">
+            <div class="slide-header">
+                <span>Australia</span>
+                <span class="slide-number">39</span>
+            </div>
+            <img src="images/pages-039.png" alt="Page 39 - Australia">
+        </div>
+        
+        <div class="slide" id="slide-40">
+            <div class="slide-header">
+                <span>Export Grocery</span>
+                <span class="slide-number">40</span>
+            </div>
+            <img src="images/pages-040.png" alt="Page 40 - Export Grocery">
+        </div>
+        
+        <div class="slide" id="slide-41">
+            <div class="slide-header">
+                <span>Club</span>
+                <span class="slide-number">41</span>
+            </div>
+            <img src="images/pages-041.png" alt="Page 41 - Club">
+        </div>
+        
+        <div class="slide" id="slide-42">
+            <div class="slide-header">
+                <span>PL UK & Export</span>
+                <span class="slide-number">42</span>
+            </div>
+            <img src="images/pages-042.png" alt="Page 42 - PL UK & Export">
+        </div>
+        
+        <div class="slide" id="slide-43">
+            <div class="slide-header">
+                <span>In Summary</span>
+                <span class="slide-number">43</span>
+            </div>
+            <img src="images/pages-043.png" alt="Page 43 - UK Summary">
+        </div>
+        
+        <div class="slide" id="slide-44">
+            <div class="slide-header">
+                <span>US Commercial</span>
+                <span class="slide-number">44</span>
+            </div>
+            <img src="images/pages-044.png" alt="Page 44 - US Commercial">
+        </div>
+        
+        <div class="slide" id="slide-45">
+            <div class="slide-header">
+                <span>US Breaking Through</span>
+                <span class="slide-number">45</span>
+            </div>
+            <img src="images/pages-045.png" alt="Page 45 - US Breaking Through">
+        </div>
+        
+        <div class="slide" id="slide-46">
+            <div class="slide-header">
+                <span>Category Review</span>
+                <span class="slide-number">46</span>
+            </div>
+            <img src="images/pages-046.png" alt="Page 46 - Category Review">
+        </div>
+        
+        <div class="slide" id="slide-47">
+            <div class="slide-header">
+                <span>Top/Bottom Brands</span>
+                <span class="slide-number">47</span>
+            </div>
+            <img src="images/pages-047.png" alt="Page 47 - Top/Bottom Brands">
+        </div>
+        
+        <div class="slide" id="slide-48">
+            <div class="slide-header">
+                <span>24/25 Priority Accounts by Channel</span>
+                <span class="slide-number">48</span>
+            </div>
+            <img src="images/pages-048.png" alt="Page 48 - Priority Accounts US">
+        </div>
+        
+        <div class="slide" id="slide-49">
+            <div class="slide-header">
+                <span>Update on Authorizations</span>
+                <span class="slide-number">49</span>
+            </div>
+            <img src="images/pages-049.png" alt="Page 49 - Update on Authorizations">
+        </div>
+        
+        <div class="slide" id="slide-50">
+            <div class="slide-header">
+                <span>Submissions Waiting for Answer</span>
+                <span class="slide-number">50</span>
+            </div>
+            <img src="images/pages-050.png" alt="Page 50 - Submissions Waiting">
+        </div>
+        
+        <div class="slide" id="slide-51">
+            <div class="slide-header">
+                <span>Current A & Regional Approvals</span>
+                <span class="slide-number">51</span>
+            </div>
+            <img src="images/pages-051.png" alt="Page 51 - Current Approvals Map">
+        </div>
+        
+        <div class="slide" id="slide-52">
+            <div class="slide-header">
+                <span>Currently Under Review for 2025</span>
+                <span class="slide-number">52</span>
+            </div>
+            <img src="images/pages-052.png" alt="Page 52 - Under Review Map">
+        </div>
+        
+        <div class="slide" id="slide-53">
+            <div class="slide-header">
+                <span>US Forecasted Store Count</span>
+                <span class="slide-number">53</span>
+            </div>
+            <img src="images/pages-053.png" alt="Page 53 - US Store Count">
+        </div>
+        
+        <div class="slide" id="slide-54">
+            <div class="slide-header">
+                <span>2025 USA Forecast Projection</span>
+                <span class="slide-number">54</span>
+            </div>
+            <img src="images/pages-054.png" alt="Page 54 - 2025 USA Forecast">
+        </div>
+        
+        <div class="slide" id="slide-55">
+            <div class="slide-header">
+                <span>Near Term US Sales Growth Structure</span>
+                <span class="slide-number">55</span>
+            </div>
+            <img src="images/pages-055.png" alt="Page 55 - US Sales Structure">
+        </div>
+        
+        <div class="slide" id="slide-56">
+            <div class="slide-header">
+                <span>In Summary</span>
+                <span class="slide-number">56</span>
+            </div>
+            <img src="images/pages-056.png" alt="Page 56 - US Summary">
+        </div>
+        
+        <div class="slide" id="slide-57">
+            <div class="slide-header">
+                <span>Marketing Revue</span>
+                <span class="slide-number">57</span>
+            </div>
+            <img src="images/pages-057.png" alt="Page 57 - Marketing Revue">
+        </div>
+        
+        <div class="slide" id="slide-58">
+            <div class="slide-header">
+                <span>From / To</span>
+                <span class="slide-number">58</span>
+            </div>
+            <img src="images/pages-058.png" alt="Page 58 - From/To">
+        </div>
+        
+        <div class="slide" id="slide-59">
+            <div class="slide-header">
+                <span>Doughlicious Is...</span>
+                <span class="slide-number">59</span>
+            </div>
+            <img src="images/pages-059.png" alt="Page 59 - Doughlicious Is">
+        </div>
+        
+        <div class="slide" id="slide-60">
+            <div class="slide-header">
+                <span>We're a Snack for the Masses</span>
+                <span class="slide-number">60</span>
+            </div>
+            <img src="images/pages-060.png" alt="Page 60 - Snack for the Masses">
+        </div>
+        
+        <div class="slide" id="slide-61">
+            <div class="slide-header">
+                <span>Our Consumer Target</span>
+                <span class="slide-number">61</span>
+            </div>
+            <img src="images/pages-061.png" alt="Page 61 - Consumer Target">
+        </div>
+        
+        <div class="slide" id="slide-62">
+            <div class="slide-header">
+                <span>Our Brand Personality</span>
+                <span class="slide-number">62</span>
+            </div>
+            <img src="images/pages-062.png" alt="Page 62 - Brand Personality">
+        </div>
+        
+        <div class="slide" id="slide-63">
+            <div class="slide-header">
+                <span>What Did We Do - 360 Approach</span>
+                <span class="slide-number">63</span>
+            </div>
+            <img src="images/pages-063.png" alt="Page 63 - What We Did - 360">
+        </div>
+        
+        <div class="slide" id="slide-64">
+            <div class="slide-header">
+                <span>What Did We Do - Smashed It</span>
+                <span class="slide-number">64</span>
+            </div>
+            <img src="images/pages-064.png" alt="Page 64 - What We Did - Smashed It">
+        </div>
+        
+        <div class="slide" id="slide-65">
+            <div class="slide-header">
+                <span>Epic Social Media</span>
+                <span class="slide-number">65</span>
+            </div>
+            <img src="images/pages-065.png" alt="Page 65 - Social Media">
+        </div>
+        
+        <div class="slide" id="slide-66">
+            <div class="slide-header">
+                <span>Events</span>
+                <span class="slide-number">66</span>
+            </div>
+            <img src="images/pages-066.png" alt="Page 66 - Events">
+        </div>
+        
+        <div class="slide" id="slide-67">
+            <div class="slide-header">
+                <span>Offices & Trade Shows</span>
+                <span class="slide-number">67</span>
+            </div>
+            <img src="images/pages-067.png" alt="Page 67 - Offices & Trade Shows">
+        </div>
+        
+        <div class="slide" id="slide-68">
+            <div class="slide-header">
+                <span>Super Sneaky Shopper</span>
+                <span class="slide-number">68</span>
+            </div>
+            <img src="images/pages-068.png" alt="Page 68 - Super Sneaky Shopper">
+        </div>
+        
+        <div class="slide" id="slide-69">
+            <div class="slide-header">
+                <span>The Results - Digital Presence</span>
+                <span class="slide-number">69</span>
+            </div>
+            <img src="images/pages-069.png" alt="Page 69 - Digital Results">
+        </div>
+        
+        <div class="slide" id="slide-70">
+            <div class="slide-header">
+                <span>Instagram Results</span>
+                <span class="slide-number">70</span>
+            </div>
+            <img src="images/pages-070.png" alt="Page 70 - Instagram Results">
+        </div>
+        
+        <div class="slide" id="slide-71">
+            <div class="slide-header">
+                <span>TikTok Results</span>
+                <span class="slide-number">71</span>
+            </div>
+            <img src="images/pages-071.png" alt="Page 71 - TikTok Results">
+        </div>
+        
+        <div class="slide" id="slide-72">
+            <div class="slide-header">
+                <span>ROS Uplift Results</span>
+                <span class="slide-number">72</span>
+            </div>
+            <img src="images/pages-072.png" alt="Page 72 - ROS Uplift">
+        </div>
+        
+        <div class="slide" id="slide-73">
+            <div class="slide-header">
+                <span>IRI Study Results</span>
+                <span class="slide-number">73</span>
+            </div>
+            <img src="images/pages-073.png" alt="Page 73 - IRI Study Results">
+        </div>
+        
+        <div class="slide" id="slide-74">
+            <div class="slide-header">
+                <span>Purchase Intent Study</span>
+                <span class="slide-number">74</span>
+            </div>
+            <img src="images/pages-074.png" alt="Page 74 - Purchase Intent">
+        </div>
+        
+        <div class="slide" id="slide-75">
+            <div class="slide-header">
+                <span>What Did We Learn</span>
+                <span class="slide-number">75</span>
+            </div>
+            <img src="images/pages-075.png" alt="Page 75 - What We Learned">
+        </div>
+        
+        <div class="slide" id="slide-76">
+            <div class="slide-header">
+                <span>2025 Global Brand Strategy</span>
+                <span class="slide-number">76</span>
+            </div>
+            <img src="images/pages-076.png" alt="Page 76 - 2025 Brand Strategy">
+        </div>
+        
+        <div class="slide" id="slide-77">
+            <div class="slide-header">
+                <span>Focus on the Right Projects</span>
+                <span class="slide-number">77</span>
+            </div>
+            <img src="images/pages-077.png" alt="Page 77 - Focus on Right Projects">
+        </div>
+        
+        <div class="slide" id="slide-78">
+            <div class="slide-header">
+                <span>Fame - Build Muscle Memory</span>
+                <span class="slide-number">78</span>
+            </div>
+            <img src="images/pages-078.png" alt="Page 78 - Fame - Muscle Memory">
+        </div>
+        
+        <div class="slide" id="slide-79">
+            <div class="slide-header">
+                <span>Summer of Dough 2.0</span>
+                <span class="slide-number">79</span>
+            </div>
+            <img src="images/pages-079.png" alt="Page 79 - Summer of Dough 2.0">
+        </div>
+        
+        <div class="slide" id="slide-80">
+            <div class="slide-header">
+                <span>Broaden Coverage</span>
+                <span class="slide-number">80</span>
+            </div>
+            <img src="images/pages-080.png" alt="Page 80 - Broaden Coverage">
+        </div>
+        
+        <div class="slide" id="slide-81">
+            <div class="slide-header">
+                <span>Thumb Stopping Social</span>
+                <span class="slide-number">81</span>
+            </div>
+            <img src="images/pages-081.png" alt="Page 81 - Thumb Stopping Social 1">
+        </div>
+        
+        <div class="slide" id="slide-82">
+            <div class="slide-header">
+                <span>Thumb Stopping Social - Content</span>
+                <span class="slide-number">82</span>
+            </div>
+            <img src="images/pages-082.png" alt="Page 82 - Thumb Stopping Social 2">
+        </div>
+        
+        <div class="slide" id="slide-83">
+            <div class="slide-header">
+                <span>Crafty Collabs</span>
+                <span class="slide-number">83</span>
+            </div>
+            <img src="images/pages-083.png" alt="Page 83 - Crafty Collabs">
+        </div>
+        
+        <div class="slide" id="slide-84">
+            <div class="slide-header">
+                <span>Trial - Light Up London</span>
+                <span class="slide-number">84</span>
+            </div>
+            <img src="images/pages-084.png" alt="Page 84 - Trial - Sampling">
+        </div>
+        
+        <div class="slide" id="slide-85">
+            <div class="slide-header">
+                <span>Optimised Hit-Squadding</span>
+                <span class="slide-number">85</span>
+            </div>
+            <img src="images/pages-085.png" alt="Page 85 - Hit-Squadding">
+        </div>
+        
+        <div class="slide" id="slide-86">
+            <div class="slide-header">
+                <span>Velocity - Fix the Mix</span>
+                <span class="slide-number">86</span>
+            </div>
+            <img src="images/pages-086.png" alt="Page 86 - Velocity - Fix the Mix">
+        </div>
+        
+        <div class="slide" id="slide-87">
+            <div class="slide-header">
+                <span>Doughminate the Path to Purchase</span>
+                <span class="slide-number">87</span>
+            </div>
+            <img src="images/pages-087.png" alt="Page 87 - Path to Purchase">
+        </div>
+        
+        <div class="slide" id="slide-88">
+            <div class="slide-header">
+                <span>360 Calendar - UK</span>
+                <span class="slide-number">88</span>
+            </div>
+            <img src="images/pages-088.png" alt="Page 88 - UK 360 Calendar">
+        </div>
+        
+        <div class="slide" id="slide-89">
+            <div class="slide-header">
+                <span>360 Calendar - US</span>
+                <span class="slide-number">89</span>
+            </div>
+            <img src="images/pages-089.png" alt="Page 89 - US 360 Calendar">
+        </div>
+        
+        <div class="slide" id="slide-90">
+            <div class="slide-header">
+                <span>New Product Development</span>
+                <span class="slide-number">90</span>
+            </div>
+            <img src="images/pages-090.png" alt="Page 90 - NPD">
+        </div>
+        
+        <div class="slide" id="slide-91">
+            <div class="slide-header">
+                <span>Approach to Innovation</span>
+                <span class="slide-number">91</span>
+            </div>
+            <img src="images/pages-091.png" alt="Page 91 - Approach to Innovation">
+        </div>
+        
+        <div class="slide" id="slide-92">
+            <div class="slide-header">
+                <span>What Our Products Need to Be</span>
+                <span class="slide-number">92</span>
+            </div>
+            <img src="images/pages-092.png" alt="Page 92 - What Products Need">
+        </div>
+        
+        <div class="slide" id="slide-93">
+            <div class="slide-header">
+                <span>How We Formulate</span>
+                <span class="slide-number">93</span>
+            </div>
+            <img src="images/pages-093.png" alt="Page 93 - How We Formulate">
+        </div>
+        
+        <div class="slide" id="slide-94">
+            <div class="slide-header">
+                <span>Focus on the Right Projects</span>
+                <span class="slide-number">94</span>
+            </div>
+            <img src="images/pages-094.png" alt="Page 94 - Focus on Projects">
+        </div>
+        
+        <div class="slide" id="slide-95">
+            <div class="slide-header">
+                <span>How We Manage the Process: Stage Gate</span>
+                <span class="slide-number">95</span>
+            </div>
+            <img src="images/pages-095.png" alt="Page 95 - Stage Gate Process">
+        </div>
+        
+        <div class="slide" id="slide-96">
+            <div class="slide-header">
+                <span>Gate 1 - How We Ensure Focus</span>
+                <span class="slide-number">96</span>
+            </div>
+            <img src="images/pages-096.png" alt="Page 96 - Gate 1">
+        </div>
+        
+        <div class="slide" id="slide-97">
+            <div class="slide-header">
+                <span>2025 NPD Pipeline</span>
+                <span class="slide-number">97</span>
+            </div>
+            <img src="images/pages-097.png" alt="Page 97 - 2025 NPD Pipeline">
+        </div>
+        
+        <div class="slide" id="slide-98">
+            <div class="slide-header">
+                <span>2025 NPD KPIs</span>
+                <span class="slide-number">98</span>
+            </div>
+            <img src="images/pages-098.png" alt="Page 98 - 2025 NPD KPIs">
+        </div>
+        
+        <div class="slide" id="slide-99">
+            <div class="slide-header">
+                <span>US Facility Update</span>
+                <span class="slide-number">99</span>
+            </div>
+            <img src="images/pages-099.png" alt="Page 99 - US Facility Update">
+        </div>
+        
+        <div class="slide" id="slide-100">
+            <div class="slide-header">
+                <span>Hybrid Co-Manufacturing Timeline</span>
+                <span class="slide-number">100</span>
+            </div>
+            <img src="images/pages-100.png" alt="Page 100 - Co-Manufacturing Timeline">
+        </div>
+        
+        <div class="slide" id="slide-101">
+            <div class="slide-header">
+                <span>Doughlicious Culture</span>
+                <span class="slide-number">101</span>
+            </div>
+            <img src="images/pages-101.png" alt="Page 101 - Doughlicious Culture">
+        </div>
+        
+        <div class="slide" id="slide-102">
+            <div class="slide-header">
+                <span>Culture Visual</span>
+                <span class="slide-number">102</span>
+            </div>
+            <img src="images/pages-102.png" alt="Page 102 - Culture Visual">
+        </div>
+        
+        <div class="slide" id="slide-103">
+            <div class="slide-header">
+                <span>Doughlicious Pillars</span>
+                <span class="slide-number">103</span>
+            </div>
+            <img src="images/pages-103.png" alt="Page 103 - Doughlicious Pillars">
+        </div>
+        
+        <div class="slide" id="slide-104">
+            <div class="slide-header">
+                <span>Pillars Detail</span>
+                <span class="slide-number">104</span>
+            </div>
+            <img src="images/pages-104.png" alt="Page 104 - Pillars Detail">
+        </div>
+        
+        <div class="slide" id="slide-105">
+            <div class="slide-header">
+                <span>Culture Image</span>
+                <span class="slide-number">105</span>
+            </div>
+            <img src="images/pages-105.png" alt="Page 105 - Culture Image">
+        </div>
+        
+        <div class="slide" id="slide-106">
+            <div class="slide-header">
+                <span>Action Plans and Next Steps</span>
+                <span class="slide-number">106</span>
+            </div>
+            <img src="images/pages-106.png" alt="Page 106 - Action Plans">
+        </div>
+        
+        <div class="slide" id="slide-107">
+            <div class="slide-header">
+                <span>Next Steps</span>
+                <span class="slide-number">107</span>
+            </div>
+            <img src="images/pages-107.png" alt="Page 107 - Next Steps">
+        </div>
+        
+        <div class="slide" id="slide-108">
+            <div class="slide-header">
+                <span>Closing Remarks</span>
+                <span class="slide-number">108</span>
+            </div>
+            <img src="images/pages-108.png" alt="Page 108 - Closing Remarks">
+        </div>
+        
+        <div class="slide" id="slide-109">
+            <div class="slide-header">
+                <span>End</span>
+                <span class="slide-number">109</span>
+            </div>
+            <img src="images/pages-109.png" alt="Page 109 - End">
+        </div>
+    </div>
+    
+    <a href="#" class="back-to-top" title="Back to Top">↑</a>
+    
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 109;
+        
+        function scrollToSlide(num) {
+            num = parseInt(num);
+            if (num >= 1 && num <= totalSlides) {
+                currentSlide = num;
+                document.getElementById('slideSelect').value = num;
+                document.getElementById('slide-' + num).scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                scrollToSlide(currentSlide + 1);
+            }
+        }
+        
+        function prevSlide() {
+            if (currentSlide > 1) {
+                scrollToSlide(currentSlide - 1);
+            }
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') {
+                e.preventDefault();
+                nextSlide();
+            } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                prevSlide();
+            } else if (e.key === 'Home') {
+                e.preventDefault();
+                scrollToSlide(1);
+            } else if (e.key === 'End') {
+                e.preventDefault();
+                scrollToSlide(totalSlides);
+            }
+        });
+        
+        // Update current slide on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const slideId = entry.target.id;
+                    const slideNum = parseInt(slideId.replace('slide-', ''));
+                    if (!isNaN(slideNum)) {
+                        currentSlide = slideNum;
+                        document.getElementById('slideSelect').value = slideNum;
+                    }
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        // Observe all slides
+        document.querySelectorAll('.slide').forEach(slide => {
+            observer.observe(slide);
+        });
+    </script>
+</body>
+</html>
